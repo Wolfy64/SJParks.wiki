@@ -1,7 +1,7 @@
-# Get
+# Get 
 
 `/api/parks` 
-> Fetch the list of all parks in JSON format
+> Fetch the list of all parks in JSON format from the payload
 ```javascript
 {
    _id: String,
