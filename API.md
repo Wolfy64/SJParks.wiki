@@ -1,6 +1,6 @@
 # API
 
-Will returns JSON structured like this:
+All requests return JSON object structured like this:
 
 ✅Success 200
 ```js
@@ -14,6 +14,6 @@ Will returns JSON structured like this:
 ```js
 {
   success: false,
-  message: 'Something went wrong',
+  message: String,
 }
 ```
