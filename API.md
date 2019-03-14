@@ -3,15 +3,15 @@
 All requests return JSON object structured like this:
 
 ✅Success 200
-```js
+```javascript
 {
   success: true,
-  payload: Object | Array,
+  payload: Mixed,
 }
 ```
 
 🚫Error 4xx
-```js
+```javascript
 {
   success: false,
   message: String,
