@@ -17,3 +17,47 @@ All requests return JSON object structured like this:
   message: String,
 }
 ```
+
+***
+
+## Get 
+
+`/api/parks` 
+Fetch the list of all parks in JSON format from the payload
+```javascript
+{
+   _id: String,
+   code: String,
+   name: String
+}
+
+```
+
+***
+
+## Post
+
+`/api/subscribe`
+Subscribe a phone to a list of parks.
+```js
+{
+  phone: String,
+  addParks: [String],
+}
+```
+Response(exemple):
+```
+{
+  phone: "123-456-7890",
+  addParks: ["park1._id", "park2._id", ...],
+}
+
+```
+
+***
+
+## Delete
+
+***
+
+## Put
