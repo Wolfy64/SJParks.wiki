@@ -1,5 +1,14 @@
 # Welcome to the SJParks wiki!
 
+**San Jose Parks Department Staff and residents** need a notification platform to improve communication with the regular visitors of these parks.
+
+They need **as soon as possible** an App that will be on an online web platform for San Jose use only.
+
+The provided problem is greater than the current deliverable. San Jose has been looking for a fully functional web app that deals with a wider range of services. We are starting with a solution of custom notifications through text directed towards informing regular visitors. 
+
+We started out with this end because introduction of the informative application will spark the interest from regular visitors, and provide the basis of expansion into visitor issue filing widgets and gain immediate feedback.
+
+
 ## Subscriber User Flow
 
 ### Subscription through Text
