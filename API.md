@@ -10,7 +10,7 @@ All requests return JSON object structured like this:
 }
 ```
 
-🚫Error 4xx
+⛔️Error 4xx
 ```javascript
 {
   success: false,
@@ -22,8 +22,21 @@ All requests return JSON object structured like this:
 
 ## Get 
 
-`/api/parks` 
+⬆️`/auth` Check if user is Authenticated
+
+📦Payload:
+```
+{
+   _id: String,
+}
+```
+
+***
+
+⬆️`/api/parks` 
 Fetch the list of all parks in JSON format from the payload
+
+📦Payload is an array of::
 ```javascript
 {
    _id: String,
@@ -36,16 +49,19 @@ Fetch the list of all parks in JSON format from the payload
 
 ## Post
 
-`/login` 
+⬆️`/login` 
 This will authenticate a user provided email and password
 ```javascript
 {
    email: String,
    password: String,
 }
-
 ```
-`/api/subscribe`
+🚫No Payload
+
+***
+
+⬆️`/api/subscribe`
 Subscribe a phone to a list of parks.
 ```js
 {
@@ -53,7 +69,7 @@ Subscribe a phone to a list of parks.
   addParks: [String],
 }
 ```
-Response(exemple):
+📦Payload(exemple):
 ```
 {
   phone: "123-456-7890",
