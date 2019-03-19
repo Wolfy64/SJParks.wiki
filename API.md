@@ -30,13 +30,21 @@ Fetch the list of all parks in JSON format from the payload
    code: String,
    name: String
 }
-
 ```
 
 ***
 
 ## Post
 
+`/login` 
+This will authenticate a user provided email and password
+```javascript
+{
+   email: String,
+   password: String,
+}
+
+```
 `/api/subscribe`
 Subscribe a phone to a list of parks.
 ```js
