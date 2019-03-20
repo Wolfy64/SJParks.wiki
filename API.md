@@ -33,6 +33,12 @@ All requests return JSON object structured like this:
 
 ***
 
+⬆️`/logout` This will logout current admin (i.e. destroy token) and redirect to login page
+
+🚫No Payload
+
+***
+
 ⬆️`/api/parks` 
 Fetch the list of all parks in JSON format from the payload
 
